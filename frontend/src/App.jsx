@@ -1,13 +1,21 @@
 import { useState } from "react";
-import LandPage from "./components/landingPage/Landpage";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import "./App.css";
+import Home from "./pages/Home";
+// import { useAuth } from "@clerk/clerk-react";
+import Signup from "./pages/Signup";
+import Signin from "./pages/Signin";
 
 const App = () => {
+
+
+      // const {user} = useAuth();
+
   return (
     <BrowserRouter>
       <Routes>
-        <Route path="/" element={<LandPage />} />
+        <Route path="/" element={<Home />} />
+         <Route path="/signin" element={<Signin />} />
+          <Route path="/signup" element={<Signup />} />
       </Routes>
     </BrowserRouter>
   );
