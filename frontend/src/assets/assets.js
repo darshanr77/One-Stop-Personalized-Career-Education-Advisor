@@ -13,7 +13,7 @@ import pencil from "./girl_pencil.png";
 import star from "./star.png";
 import hand from "./section3_hand.png";
 
-export {
+const assets = {
   card1,
   card2,
   card3,
@@ -27,3 +27,5 @@ export {
   star,
   hand,
 };
+
+export default assets;

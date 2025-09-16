@@ -1,22 +1,21 @@
-import { useState } from "react";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
 import Home from "./pages/Home";
-// import { useAuth } from "@clerk/clerk-react";
-import Signup from "./pages/Signup";
-import Signin from "./pages/Signin";
+// import Navbar here
+import { Toaster } from "react-hot-toast";
+import Signin from './pages/Signin';
+import Signup from './pages/Signup'
 
 const App = () => {
-
-
-      // const {user} = useAuth();
-
   return (
     <BrowserRouter>
+      {/* Move Navbar here so it appears on all pages */}
       <Routes>
         <Route path="/" element={<Home />} />
-         <Route path="/signin" element={<Signin />} />
-          <Route path="/signup" element={<Signup />} />
+        <Route path="/signin" element={<Signin />} />
+        <Route path="/signup" element={<Signup />} />
       </Routes>
+
+      <Toaster position="top-center" reverseOrder={false} />
     </BrowserRouter>
   );
 };

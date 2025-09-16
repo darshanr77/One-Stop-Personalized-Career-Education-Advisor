@@ -1,12 +1,12 @@
-import { SignUp } from '@clerk/clerk-react'
-import React from 'react'
+import React from "react";
+import { SignUp } from "@clerk/clerk-react";
 
 const Signup = () => {
   return (
-    <div>
+    <div className="flex justify-center items-center h-screen">
       <SignUp />
     </div>
-  )
-}
+  );
+};
 
-export default Signup
+export default Signup;
