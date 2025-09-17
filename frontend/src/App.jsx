@@ -6,6 +6,7 @@ import Signin from './pages/Signin';
 import Signup from './pages/Signup'
 
 const App = () => {
+  
   return (
     <BrowserRouter>
       {/* Move Navbar here so it appears on all pages */}
